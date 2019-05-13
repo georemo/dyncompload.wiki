@@ -11,7 +11,7 @@ Ref repository: https://github.com/maximusk/Here-is-what-you-need-to-know-about-
 This project focuses on 'Loaded and Compled'
 ### Update: 13th May 2019:
 The loading was successfully achieved but with tonnes of warnings shown at the tail of this post.
-This project was created with the following:
+This project was created with the following:<br>
 1. 'ng new dyncompload'
 1. A folder was created dynload and source codes for dynamic contents were added.
 1. app.modules.ts was updated accordingly as per the above
