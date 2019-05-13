@@ -18,11 +18,9 @@ This project was created with the following:<br>
 1. app.component.html was also updated for rendering  
 1. The app worked after all the directory references were harmonised.
 ## Issues:
-1. `System.import()` deprecation warning. 
-`import()` was used as a substitute
-2. `System.import()` or `import()` prefers string literals but could not use variables instead.
-Following advise from here: https://stackoverflow.com/questions/47954655/dynamic-imports-in-es6-with-runtime-variables
-...we applied: `import(`../components/${res}`)` for variable and the process worked as expect...but with warnings.
+1. Even though a module is loading via variable, how can this be reloaded during runtime? The project uses ngAfterViewInit() to do the loading. Can it be invoked during runtime?
+1. `System.import()` deprecation warning. `import()` was used as a substitute. `System.import()` or `import()` prefers string literals but could not use variables instead.
+1. Following advise from here: https://stackoverflow.com/questions/47954655/dynamic-imports-in-es6-with-runtime-variables, we applied: `import(`../components/${res}`)` for variable and the process worked as expect...but with warnings.
 Below is the complation log with the warnings:
 `> dyncompload@0.0.0 start /Users/goremo/Documents/angular/dynamic component loading/dyncompload`
 `> ng serve`
